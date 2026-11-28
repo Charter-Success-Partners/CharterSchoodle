@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-28",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -28051,6 +28051,36 @@
         {
           "text": "Its official parent organization uses the mission line, \"to surround students with a community of support, empowering them to stay in school.\"",
           "difficulty": 4
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter C."
+        }
+      ]
+    },
+    {
+      "date": "2028-11-27",
+      "answerSchoolId": "carolina-international-school",
+      "clues": [
+        {
+          "text": "Official pages list Dr. Paul Bryant as Head of School and Mrs. La-Kisha Donaldson as Principal.",
+          "difficulty": 8
+        },
+        {
+          "text": "The school says its curriculum includes international and environmental studies and that athletics compete in both NCHSAA and the Carolina Beltway Conference.",
+          "difficulty": 7
+        },
+        {
+          "text": "Its four core values are Respect, Responsibility, Solutions, and Service.",
+          "difficulty": 5
+        },
+        {
+          "text": "Its mission says the school nurtures students' natural curiosity and joy of learning through a challenging, interdisciplinary, international curriculum.",
+          "difficulty": 3
+        },
+        {
+          "text": "Its signature statement is \"The World is Our Family.\"",
+          "difficulty": 2
         },
         {
           "difficulty": 1,
