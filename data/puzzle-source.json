@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 936,
+    "puzzleCount": 937,
     "startDate": "2026-05-07",
-    "endDate": "2028-11-27"
+    "endDate": "2028-11-28"
   },
   "puzzles": [
     {
@@ -28111,6 +28111,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter C."
+        }
+      ]
+    },
+    {
+      "date": "2028-11-28",
+      "answerSchoolId": "johnston-charter-academy",
+      "clues": [
+        {
+          "text": "Official pages list Jamila Bowser as principal.",
+          "difficulty": 8
+        },
+        {
+          "text": "The school says its Moral Focus program teaches virtues like respect, gratitude, and courage as part of daily learning.",
+          "difficulty": 5
+        },
+        {
+          "text": "Official materials say the school opened in 2018.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its mission says rigorous academics, character development, and attention to individual student progress help develop critical-thinking scholars.",
+          "difficulty": 3
+        },
+        {
+          "text": "Its public-facing slogan is \"Elevating Education, Building Character.\"",
+          "difficulty": 2
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter J."
         }
       ]
     }
