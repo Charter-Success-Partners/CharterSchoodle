@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -28115,6 +28115,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter J."
+        }
+      ]
+    },
+    {
+      "date": "2028-11-29",
+      "answerSchoolId": "central-park-school-for-children",
+      "clues": [
+        {
+          "text": "The executive director's message says the school was one of the state's first 100 charter schools.",
+          "difficulty": 7
+        },
+        {
+          "text": "Its published values for children include kindness, empathy, generosity, honesty, and learning through play, art, music, dance, drama, and creative writing.",
+          "difficulty": 6
+        },
+        {
+          "text": "Official history says it was the state's first Project Based Learning public school and the first diverse-by-design public charter school in the Southern United States.",
+          "difficulty": 5
+        },
+        {
+          "text": "The school says it nurtures children's natural eagerness through child-centered Project Based Learning, arts integration, and outdoor learning.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its mission is expressed in three words: All Children Thrive.",
+          "difficulty": 2
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter C."
         }
       ]
     }
