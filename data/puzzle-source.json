@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-02",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 938,
+    "puzzleCount": 940,
     "startDate": "2026-05-07",
-    "endDate": "2028-11-29"
+    "endDate": "2028-12-01"
   },
   "puzzles": [
     {
@@ -28171,6 +28171,66 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter C."
+        }
+      ]
+    },
+    {
+      "date": "2028-11-30",
+      "answerSchoolId": "rising-leaders-academy",
+      "clues": [
+        {
+          "text": "The school says it focuses on developing the whole child through leadership, character, and personal responsibility.",
+          "difficulty": 7
+        },
+        {
+          "text": "Official pages say the campus operates on a year-round calendar.",
+          "difficulty": 6
+        },
+        {
+          "text": "The school calls its community the Wolfpack.",
+          "difficulty": 6
+        },
+        {
+          "text": "Official materials repeatedly describe the school as a safe, small school environment where every child feels seen, valued, and supported.",
+          "difficulty": 5
+        },
+        {
+          "text": "Its mission says the school empowers students to be lifelong learners, innovative thinkers, and good citizens able to compete globally.",
+          "difficulty": 4
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter R."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-01",
+      "answerSchoolId": "woods-charter",
+      "clues": [
+        {
+          "text": "Another value statement says the school values strong relationships marked by mutual respect and trust.",
+          "difficulty": 6
+        },
+        {
+          "text": "The site's values include academic excellence rooted in classical liberal arts and modern science.",
+          "difficulty": 6
+        },
+        {
+          "text": "Its mission says students should become young citizens with a solid academic foundation, a passion for learning, and exemplary character.",
+          "difficulty": 5
+        },
+        {
+          "text": "The school envisions an extraordinary educational journey that leads to a life of leadership and service.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its athletic identity is the Wolves.",
+          "difficulty": 2
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter W."
         }
       ]
     }
