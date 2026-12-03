@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -28205,6 +28205,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter W."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-02",
+      "answerSchoolId": "greensboro-academy",
+      "clues": [
+        {
+          "text": "Official pages list Tracey Duhaime as principal and Brian Clarida as board president.",
+          "difficulty": 8
+        },
+        {
+          "text": "Its homepage cites a Stanford University study saying National Heritage Academies partner-school students gained the equivalent of 3.5 months of additional learning each year.",
+          "difficulty": 7
+        },
+        {
+          "text": "Its board documents state that the school, in cooperation with parents and community, strives to challenge students to reach their highest potential in academic excellence and moral character.",
+          "difficulty": 5
+        },
+        {
+          "text": "The school says it shapes instruction around each child's strengths and abilities and integrates Moral Focus lessons into every school day.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its public-facing motto is \"Elevating Education, Building Character.\"",
+          "difficulty": 3
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter G."
         }
       ]
     }
