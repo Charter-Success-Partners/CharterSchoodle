@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -28235,6 +28235,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter G."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-03",
+      "answerSchoolId": "mountain-city-public-montessori",
+      "clues": [
+        {
+          "text": "Its mission promises equitable access to a high-quality, relevant Montessori education that strengthens community.",
+          "difficulty": 8
+        },
+        {
+          "text": "Its Montessori model emphasizes multi-age classrooms, three-hour work periods, and hands-on materials that build executive-function skills.",
+          "difficulty": 6
+        },
+        {
+          "text": "Its instructional identity is explicitly Montessori.",
+          "difficulty": 5
+        },
+        {
+          "text": "The word Public appears directly in its official identity.",
+          "difficulty": 5
+        },
+        {
+          "text": "Its official website uses the domain mountaincitypublic.org.",
+          "difficulty": 4
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter M."
         }
       ]
     }
