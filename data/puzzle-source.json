@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 942,
+    "puzzleCount": 943,
     "startDate": "2026-05-07",
-    "endDate": "2028-12-03"
+    "endDate": "2028-12-04"
   },
   "puzzles": [
     {
@@ -28291,6 +28291,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter M."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-04",
+      "answerSchoolId": "rolesville-charter-academy",
+      "clues": [
+        {
+          "text": "Official pages list Matthew Barringer as principal.",
+          "difficulty": 8
+        },
+        {
+          "text": "The school says students can participate in sports, clubs, art, and music as part of its activities and enrichment offerings.",
+          "difficulty": 5
+        },
+        {
+          "text": "Official materials say the school opened in 2018.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its mission says every student will develop the knowledge, tools, and skills for success through high academic and character standards.",
+          "difficulty": 3
+        },
+        {
+          "text": "Its public-facing slogan is \"Elevating Education, Building Character.\"",
+          "difficulty": 2
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter R."
         }
       ]
     }
