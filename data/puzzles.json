@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -28295,6 +28295,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter R."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-05",
+      "answerSchoolId": "corvian-community-school",
+      "clues": [
+        {
+          "text": "Its strategic priorities page says mission, vision, values, and the Portrait of a Graduate will be the school's compass.",
+          "difficulty": 7
+        },
+        {
+          "text": "Families can also find a separate Camp Corvian link on the official site.",
+          "difficulty": 6
+        },
+        {
+          "text": "The school highlights that it received national accreditation from Cognia.",
+          "difficulty": 5
+        },
+        {
+          "text": "Official language says every child can and will succeed in ways that reflect individual aptitudes, interests, and healthful lifestyle practices.",
+          "difficulty": 5
+        },
+        {
+          "text": "Its introduction says the school develops the whole child by addressing cognitive, emotional, social, and physical needs.",
+          "difficulty": 3
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter C."
         }
       ]
     }
