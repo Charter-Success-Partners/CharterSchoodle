@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 951,
+    "puzzleCount": 953,
     "startDate": "2026-05-07",
-    "endDate": "2028-12-12"
+    "endDate": "2028-12-14"
   },
   "puzzles": [
     {
@@ -28561,6 +28561,66 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter U."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-13",
+      "answerSchoolId": "raleigh-charter-high-school",
+      "clues": [
+        {
+          "text": "The board page says Lisa Huddleston has served the school as community liaison, mathematics teacher, and academic dean before becoming principal.",
+          "difficulty": 8
+        },
+        {
+          "text": "The school's preamble says it aims to sustain individual self-determination and community self-government.",
+          "difficulty": 6
+        },
+        {
+          "text": "Its lessons are described as active, social, and creative.",
+          "difficulty": 5
+        },
+        {
+          "text": "Official mission language says the school graduates citizens of the world through an interconnected learning environment.",
+          "difficulty": 5
+        },
+        {
+          "text": "Its mission statement says the school challenges college-bound students in a creative and supportive atmosphere to become knowledgeable, thoughtful, contributing citizens.",
+          "difficulty": 3
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter R."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-14",
+      "answerSchoolId": "asheville-peak-academy",
+      "clues": [
+        {
+          "text": "Official board pages list David Robinson as board chair.",
+          "difficulty": 8
+        },
+        {
+          "text": "Official pages list Kidada Wynn as executive director.",
+          "difficulty": 7
+        },
+        {
+          "text": "The school emphasizes student growth and community connection as part of its public charter model.",
+          "difficulty": 6
+        },
+        {
+          "text": "Official branding says it is \"Striving for academic excellence, cultivating leaders who will rise to the P.E.A.K.\"",
+          "difficulty": 5
+        },
+        {
+          "text": "Its materials say the school strives to close the achievement gap through personalized instruction and character education.",
+          "difficulty": 4
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter A."
         }
       ]
     }
