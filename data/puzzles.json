@@ -28597,6 +28597,36 @@
           "text": "The answer begins with the letter A."
         }
       ]
+    },
+    {
+      "date": "2028-12-15",
+      "answerSchoolId": "lake-norman-charter",
+      "clues": [
+        {
+          "text": "Three subpages under that framework are named Future Ready, Thrive, and Leadership in Action.",
+          "difficulty": 7
+        },
+        {
+          "text": "Its mission emphasizes developing college-ready learners and responsible leaders with a strong sense of social responsibility.",
+          "difficulty": 5
+        },
+        {
+          "text": "A signature framework on the site is called The Knight Standard.",
+          "difficulty": 5
+        },
+        {
+          "text": "The school says it is more than a school and is a community built on learning, leadership, and service.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its official motto is \"Together we learn, lead and serve.\"",
+          "difficulty": 2
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter L."
+        }
+      ]
     }
   ]
 }
