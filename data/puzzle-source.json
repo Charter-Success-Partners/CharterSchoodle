@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 956,
+    "puzzleCount": 957,
     "startDate": "2026-05-07",
-    "endDate": "2028-12-17"
+    "endDate": "2028-12-18"
   },
   "puzzles": [
     {
@@ -28711,6 +28711,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter A."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-18",
+      "answerSchoolId": "preeminent-charter",
+      "clues": [
+        {
+          "text": "Official pages list Shemeka Dixon as principal.",
+          "difficulty": 8
+        },
+        {
+          "text": "Its public pages highlight a structured setting built on clear expectations and consistent routines.",
+          "difficulty": 6
+        },
+        {
+          "text": "The school says it is part of National Heritage Academies and emphasizes Moral Focus as part of daily instruction.",
+          "difficulty": 5
+        },
+        {
+          "text": "Official materials say the school opened in 2000.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its mission says the school works in partnership with parents and the community to offer a challenging, character-based education in an atmosphere of high expectations.",
+          "difficulty": 3
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter P."
         }
       ]
     }
