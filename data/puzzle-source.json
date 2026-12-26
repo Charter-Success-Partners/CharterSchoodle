@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 963,
+    "puzzleCount": 964,
     "startDate": "2026-05-07",
-    "endDate": "2028-12-24"
+    "endDate": "2028-12-25"
   },
   "puzzles": [
     {
@@ -28921,6 +28921,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter E."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-25",
+      "answerSchoolId": "mountain-discovery",
+      "clues": [
+        {
+          "text": "Its sports program is described as being based on the Outward Bound principle of Collaboration and Competition.",
+          "difficulty": 7
+        },
+        {
+          "text": "The school has an afterschool program called JAM that encourages the growth of young musicians.",
+          "difficulty": 7
+        },
+        {
+          "text": "The school says its students are engaged in an experientially rich, hands-on course of study designed to maximize each child's potential as a responsible citizen of local and global communities.",
+          "difficulty": 5
+        },
+        {
+          "text": "Official history says the school opened its doors in 2002.",
+          "difficulty": 4
+        },
+        {
+          "text": "Its mission says the school inspires students to enjoy and lead their own learning.",
+          "difficulty": 3
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter M."
         }
       ]
     }
