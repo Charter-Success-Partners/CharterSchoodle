@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "notes": [
     "Automatically generated CharterSchoodle daily puzzle calendar.",
     "Built from manually validated statewide clue-bank entries with a deterministic quality-weighted school rotation.",
@@ -29,9 +29,9 @@
   },
   "stats": {
     "playableSchools": 212,
-    "puzzleCount": 969,
+    "puzzleCount": 970,
     "startDate": "2026-05-07",
-    "endDate": "2028-12-30"
+    "endDate": "2028-12-31"
   },
   "puzzles": [
     {
@@ -29101,6 +29101,36 @@
         {
           "difficulty": 1,
           "text": "The answer begins with the letter N."
+        }
+      ]
+    },
+    {
+      "date": "2028-12-31",
+      "answerSchoolId": "classical-charter-schools-of-wilmington",
+      "clues": [
+        {
+          "text": "A school announcement says Marcus Dos Santos was named headmaster in 2022.",
+          "difficulty": 8
+        },
+        {
+          "text": "Network governance pages list Colleen Combs as chair of the Board of Trustees.",
+          "difficulty": 7
+        },
+        {
+          "text": "Its academic program says students are prepared to become lifelong learners through proven curricula and strong foundations in critical thinking and communication.",
+          "difficulty": 6
+        },
+        {
+          "text": "The school says it replicates its sister schools in the Classical Charter Schools of America network.",
+          "difficulty": 5
+        },
+        {
+          "text": "Its overview says four defining elements are protected learning environments, direct instruction, highest quality teaching staff, and high expectations.",
+          "difficulty": 4
+        },
+        {
+          "difficulty": 1,
+          "text": "The answer begins with the letter C."
         }
       ]
     }
